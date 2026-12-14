@@ -9,6 +9,7 @@ purification sleeping pod.
 | File | Purpose |
 |---|---|
 | `purification_pod_day.svg` | **The infomercial.** Single self-contained animated SVG, 1280×720, 90 s timeline. Open in any browser — plays once, then use the player below to replay. |
+| `poster/` | **A1 research poster** (594×841 mm vector PDF + SVG twin + generator): headline, hero blueprint, challenge, process, impact, references. [PDF](poster/purification_pod_poster.pdf) |
 | `player.html` / `index.html` | Fullscreen player wrapper with a replay button (serves the SVG at native aspect; `index.html` is the GitHub Pages entry). |
 | `chinampa_future_vector.html` | Alternate standalone piece: **Chinampa Future — a day with the purification sleeping pod** (self-contained SMIL-animated SVG, 90 s clock). [Direct link](chinampa_future_vector.html). |
 | `generate_infomercial.py` | Deterministic generator that produces the SVG (all scene timing in one place). |
