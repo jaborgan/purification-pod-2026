@@ -16,8 +16,15 @@ purification sleeping pod.
 
 ## How to watch
 
-Open `player.html` in a browser (Chrome/Firefox/Safari), or open
-`purification_pod_day.svg` directly. The 90-second timeline starts on load.
+**Public shareable link (project submission):**
+https://jaborgan.github.io/purification-pod-2026/
+
+Served by GitHub Pages via `.github/workflows/deploy-pages.yml` (deploys on
+every push to `main`, or manually via *Run workflow*). One-time setup:
+*Settings → Pages → Build and deployment → Source: GitHub Actions.*
+
+Locally: open `index.html` (or `purification_pod_day.svg`) in any browser —
+the 90-second timeline starts on load.
 
 ## Design constraints honored
 
